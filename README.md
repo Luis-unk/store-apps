@@ -30,6 +30,31 @@ O GitHub Pages publica a raiz do branch `main`. Cada `git push` atualiza o site 
 
 O filtro por plataforma, o painel do topo e a seção "Como instalar" são montados a partir dessa lista. Cada app ganha sozinho a página de detalhes, em `app.html?id=nome-do-app`.
 
+## Página de detalhes
+
+Clicar no card, ou no app dentro do painel do topo, abre `app.html?id=nome-do-app`. O `id` é o nome em minúsculas, sem acento e com hífen no lugar dos espaços: "Flowe Hub" vira `flowe-hub`. Mudar o nome do app muda o endereço da página, e os links antigos passam a mostrar "App não encontrado".
+
+Os botões do card (Baixar, Google Play) vão direto para o destino, sem passar por essa página.
+
+| Campo em `apps.js` | Onde aparece |
+| --- | --- |
+| `telas` | Galeria. Clicar amplia; as setas do teclado passam as imagens e `Esc` fecha |
+| `sobre` | "Sobre o app", um item por parágrafo |
+| `recursos` | "O que ele faz", em pares de título e explicação |
+| `novidades` | "Novidades da versão". Opcional: sem o campo, a seção não aparece. Precisa de `versao` |
+| `instalar` | "Como instalar", aqui e na página inicial |
+| `info` | Linhas extras do quadro "Informações". Preço, plataforma, versão, situação e data entram sozinhos |
+| `links` | Links no fim do quadro "Informações" |
+
+Todos são obrigatórios, menos `novidades`. Se não houver linhas extras ou links, use `[]`.
+
+### Telas da galeria
+
+- Todas as telas de um app têm o mesmo tamanho, informado em `telas.tamanho`. Hoje são 585x1266 no Flowe e 1440x960 no Kraki.
+- Use só dados de demonstração, nunca de uma conta real.
+- Escreva uma descrição curta para cada imagem. Ela é lida por leitores de tela.
+- As do Flowe são cópias reduzidas dos prints de divulgação. As do Kraki vêm da interface com dados de exemplo: no projeto dele, rode `npm run dev` e abra `http://localhost:1420/?kraki=demo` (dock), `/launcher.html` (pesquisa) e `/settings.html` (ajustes).
+
 ## De onde vem cada app
 
 | App | Origem |
