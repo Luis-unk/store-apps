@@ -74,17 +74,17 @@ const APPS = [
     nome: "Kraki",
     descricao: "Uma dock para Windows com pesquisa, apps fixados, suas IAs e um kraken de estimação.",
     plataforma: "Windows",
-    versao: "0.5.3",
-    data: "2026-12-25",
+    versao: "0.5.5",
+    data: "2026-12-26",
     preco: 0,
     icone: "assets/img/kraki.svg",
     imagem: "assets/img/tela-kraki.png",
     alt: "O mascote Kraki acima de um trecho da dock",
     acoes: [
-      { rotulo: "Baixar", url: "https://github.com/Luis-unk/kraki-releases/releases/download/v0.5.3/Kraki_0.5.3_x64-setup.exe", baixar: true }
+      { rotulo: "Baixar", url: "https://github.com/Luis-unk/kraki-releases/releases/download/v0.5.5/Kraki_0.5.5_x64-setup.exe", baixar: true }
     ],
     instalar: [
-      "Baixe e abra o instalador (3,7 MB).",
+      "Baixe e abra o instalador (3,8 MB).",
       "Se o Windows mostrar um aviso de editor desconhecido, é porque o instalador ainda não tem assinatura digital. Em Mais informações, escolha Executar assim mesmo.",
       "Abra o Kraki. Alt+Espaço chama a pesquisa."
     ],
@@ -109,11 +109,12 @@ const APPS = [
       ["Do seu jeito", "Temas, cores, posição na tela, animações e acessórios para o Kraki."]
     ],
     novidades: [
-      "Temas prontos, incluindo o de Natal com neve e pisca-pisca",
-      "Idioma do teclado na barra",
-      "Botão para mostrar a área de trabalho"
+      "Wi-Fi: veja as redes por perto e conecte com senha, direto na dock",
+      "Bluetooth: veja os dispositivos pareados e adicione novos",
+      "Rede e hotspot: conexões ativas, aparelhos conectados, nome e senha",
+      "Sombra da dock e dos painéis sem corte na borda da janela"
     ],
-    info: [["Tamanho", "3,7 MB"], ["Sistema", "Windows 64 bits"]],
+    info: [["Tamanho", "3,8 MB"], ["Sistema", "Windows 64 bits"]],
     links: [
       ["Todas as versões", "https://github.com/Luis-unk/kraki-releases/releases"]
     ]
