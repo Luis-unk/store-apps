@@ -68,7 +68,7 @@ const APPS = [
     imagem: "assets/img/tela-kraki.png",
     alt: "O mascote Kraki acima de um trecho da dock",
     acoes: [
-      { rotulo: "Baixar", url: "downloads/Kraki_0.5.3_x64-setup.exe", baixar: true }
+      { rotulo: "Baixar", url: "https://github.com/Luis-unk/kraki-releases/releases/download/v0.5.3/Kraki_0.5.3_x64-setup.exe", baixar: true }
     ],
     instalar: [
       "Baixe e abra o instalador (3,7 MB).",
