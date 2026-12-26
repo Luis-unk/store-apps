@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>luis/store</title>
+<meta name="description" content="Os apps do Luis: Flowe no Android, Flowe Hub no navegador e Kraki, a dock para Windows.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="store.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#topo" aria-label="Início"><span id="marca">luis</span><span class="m">/store</span></a>
+    <nav aria-label="Principal">
+      <a class="lk" href="#instalar">Como instalar</a>
+      <a class="lk" href="#contato">Contato</a>
+      <a class="btn blue sm" href="#catalogo">Ver apps</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="hero" id="topo">
+  <div class="wrap">
+    <div>
+      <h1>Meus apps.<br><span>No celular, no navegador e no Windows.</span></h1>
+      <p class="lead">Flowe e Flowe Hub cuidam do seu dinheiro. O Kraki cuida da sua área de trabalho.</p>
+      <div class="cta">
+        <a class="btn blue" href="#catalogo">Ver os apps</a>
+        <a class="btn sec" id="ghBtn" href="https://github.com/Luis-unk" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <div class="panel">
+      <div class="ph"><span class="m">Disponíveis agora</span><span class="m pill" id="total"></span></div>
+      <ul id="resumo"></ul>
+      <div class="pf m" id="upd"></div>
+    </div>
+  </div>
+</div>
+
+<section id="catalogo">
+  <div class="wrap">
+    <h2>Catálogo. <span>Escolha e comece a usar.</span></h2>
+    <div class="tools">
+      <div class="tabs" id="tabs" role="group" aria-label="Filtrar por plataforma"></div>
+      <label class="srch"><input id="q" type="search" placeholder="Buscar" aria-label="Buscar apps" autocomplete="off"></label>
+    </div>
+    <ul class="grid" id="list"></ul>
+    <div class="empty" id="empty" role="status" hidden>Nenhum app encontrado.<button class="btn sec sm" id="clr" type="button">Limpar busca</button></div>
+    <noscript>Ative o JavaScript para ver o catálogo.</noscript>
+  </div>
+</section>
+
+<section id="instalar">
+  <div class="wrap">
+    <h2>Como instalar</h2>
+    <div class="steps" id="passos"></div>
+  </div>
+</section>
+
+<section class="end" id="contato">
+  <div class="wrap">
+    <h2>Ideia, bug ou pedido?<br><span>Me chama no Instagram.</span></h2>
+    <a class="btn blue" id="igBtn" href="https://www.instagram.com/meuflowe.app/" target="_blank" rel="noopener">Abrir Instagram</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap m"><span id="foot"></span><a href="#topo">voltar ao topo ↑</a></div>
+</footer>
+
+<script src="apps.js"></script>
+<script src="store.js"></script>
+</body>
+</html>
