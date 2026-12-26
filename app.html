@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>luis/store</title>
+<meta name="description" content="Detalhes do app na luis/store.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="store.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Início"><span id="marca">luis</span><span class="m">/store</span></a>
+    <nav aria-label="Principal"><a class="btn sec sm" href="index.html#catalogo"><span aria-hidden="true">←</span> Todos os apps</a></nav>
+  </div>
+</header>
+
+<main class="wrap det" id="app"><noscript>Ative o JavaScript para ver o app.</noscript></main>
+
+<dialog id="zoom" aria-label="Tela ampliada">
+  <img id="zoomImg" alt="">
+  <div class="ctrl">
+    <button class="btn sec sm" id="ant" type="button">Anterior</button>
+    <button class="btn sec sm" id="prox" type="button">Próxima</button>
+    <button class="btn sm" id="fechar" type="button">Fechar</button>
+  </div>
+</dialog>
+
+<footer>
+  <div class="wrap m"><span id="foot"></span><a href="index.html">voltar para a loja</a></div>
+</footer>
+
+<script src="apps.js"></script>
+<script src="comum.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

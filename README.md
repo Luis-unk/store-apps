@@ -9,8 +9,10 @@ HTML, CSS e JavaScript puros, sem build e sem dependências.
 | Arquivo | O que tem |
 | --- | --- |
 | `apps.js` | Perfil, lista de apps, links e passos de instalação. É o único que muda no dia a dia |
-| `index.html`, `store.css`, `store.js` | Página, visual e comportamento |
-| `assets/img` | Ícones e imagens dos cards (960x600) |
+| `index.html`, `store.js` | Página inicial, com o catálogo |
+| `app.html`, `app.js` | Página de detalhes. É um modelo só: `app.html?id=kraki` mostra o Kraki |
+| `comum.js`, `store.css` | Funções e visual usados nas duas páginas |
+| `assets/img` | Ícones, imagens dos cards (960x600) e, em `telas`, a galeria de cada app |
 
 ## Ver no computador
 
@@ -22,11 +24,11 @@ O GitHub Pages publica a raiz do branch `main`. Cada `git push` atualiza o site 
 
 ## Adicionar ou mudar um app
 
-1. Coloque o ícone e a imagem do card em `assets/img`.
+1. Coloque o ícone e a imagem do card em `assets/img` e as telas em `assets/img/telas`.
 2. Em `apps.js`, copie um bloco de `APPS` e troque os campos. O começo do arquivo explica cada um.
 3. Abra o `index.html` para conferir e faça o push.
 
-O filtro por plataforma, o painel do topo e a seção "Como instalar" são montados a partir dessa lista. Um link como `/#kraki` abre a página direto no card do app.
+O filtro por plataforma, o painel do topo e a seção "Como instalar" são montados a partir dessa lista. Cada app ganha sozinho a página de detalhes, em `app.html?id=nome-do-app`.
 
 ## De onde vem cada app
 
@@ -61,7 +63,7 @@ Para lançar uma versão:
    gh release create vX.Y.Z Kraki_X.Y.Z_x64-setup.exe -R Luis-unk/kraki-releases --title "Kraki X.Y.Z" --notes-file notas.md
    ```
 
-4. Em `apps.js`, atualize `versao`, `data` e o `url` do botão Baixar. Se o tamanho mudou, ajuste também em `instalar`.
+4. Em `apps.js`, atualize `versao`, `data`, `novidades` e o `url` do botão Baixar. Se o tamanho mudou, ajuste em `instalar` e em `info`.
 
 O instalador ainda não tem assinatura digital, então o Windows pode mostrar um aviso. Os passos de instalação explicam como continuar; quando ele for assinado, remova essa parte daqui, do `apps.js` e do README do `kraki-releases`.
 
