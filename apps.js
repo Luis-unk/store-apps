@@ -13,7 +13,7 @@
 const PERFIL = {
   nome: "Luis",
   marca: "luis",
-  instagram: "https://www.instagram.com/meuflowe.app/",
+  instagram: "https://www.instagram.com/luislipe2/",
   github: "https://github.com/Luis-unk"
 };
 
