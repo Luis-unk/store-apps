@@ -1,6 +1,6 @@
 # store-apps
 
-Página com os meus apps: Flowe (Android), Flowe Hub (web) e Kraki (Windows).
+Página com os meus apps: Flowe (Android) e Kraki (Windows).
 
 **No ar:** https://luis-unk.github.io/store-apps/
 
@@ -33,23 +33,19 @@ O filtro por plataforma, o painel do topo e a seção "Como instalar" são monta
 | App | Origem |
 | --- | --- |
 | Flowe | Beta na Play Store |
-| Flowe Hub | https://hub.flowegestaofinanceira.com.br |
 | Kraki | Releases do [kraki-releases](https://github.com/Luis-unk/kraki-releases) |
 
 ### Flowe
 
 O Flowe só é distribuído por canais oficiais, como a Play Store. A loja não oferece APK.
 
-Durante o beta, o card tem dois botões, nesta ordem:
+Durante o beta, o botão **Google Play** abre a página para ativar o teste. Ela só funciona para quem já está na lista de testadores do Play Console; para as outras pessoas, a Play Store mostra que o app não está disponível.
 
-1. **Entrar no grupo:** abre o Google Groups `flowe-app-beta`, que é a lista de testadores.
-2. **Google Play:** abre a página para ativar o teste e instalar.
+**Quando sair do beta:** em `apps.js`, troque o link do botão por `https://play.google.com/store/apps/details?id=br.com.flowegestaofinanceira`. Atualize também `selo` e `instalar`.
 
-A pessoa precisa usar o mesmo Gmail no grupo e na Play Store. Se aparecer "App não disponível", quase sempre é porque ela pulou o grupo ou usou outra conta.
+### Flowe Hub
 
-Para isso funcionar, o grupo precisa aceitar a entrada de qualquer pessoa e estar na lista de testadores do Play Console. Deixe a lista de membros visível só para os administradores.
-
-**Quando sair do beta:** em `apps.js`, troque os dois botões por um só, com `https://play.google.com/store/apps/details?id=br.com.flowegestaofinanceira`. Atualize também `selo` e `instalar`.
+Está fora da loja por enquanto. A imagem do card continua em `assets/img/tela-hub.png`, e o bloco dele está no histórico do `apps.js`.
 
 ### Kraki
 

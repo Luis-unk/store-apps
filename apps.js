@@ -29,32 +29,11 @@ const APPS = [
     imagem: "assets/img/tela-flowe.png",
     alt: "Tela inicial do Flowe com saldo, entradas, saídas e uma meta",
     acoes: [
-      { rotulo: "1. Entrar no grupo", url: "https://groups.google.com/g/flowe-app-beta" },
-      { rotulo: "2. Google Play", url: "https://play.google.com/apps/testing/br.com.flowegestaofinanceira" }
+      { rotulo: "Google Play", url: "https://play.google.com/apps/testing/br.com.flowegestaofinanceira" }
     ],
     instalar: [
-      "Entre no grupo do beta com o mesmo Gmail da sua Play Store.",
-      "Abra o link do Google Play e ative o teste.",
+      "Abra o link do Google Play com o Gmail da sua Play Store e ative o teste.",
       "Instale o Flowe e entre com sua conta Google."
-    ]
-  },
-  {
-    nome: "Flowe Hub",
-    descricao: "O Flowe no navegador. Mesma conta e mesmos dados do app, com espaço de tela grande.",
-    plataforma: "Web",
-    data: "2026-12-25",
-    selo: "Novo",
-    preco: 0,
-    icone: "assets/img/flowe.png",
-    imagem: "assets/img/tela-hub.png",
-    alt: "Início do Flowe Hub com saldo, gráfico dos meses e carteiras",
-    acoes: [
-      { rotulo: "Abrir o Hub", url: "https://hub.flowegestaofinanceira.com.br" }
-    ],
-    instalar: [
-      "Abra o Hub no navegador. Não precisa instalar nada.",
-      "Entre com a mesma conta Google do Flowe.",
-      "No iPhone, use Compartilhar e depois Adicionar à Tela de Início."
     ]
   },
   {
